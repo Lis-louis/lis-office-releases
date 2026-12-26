@@ -20,12 +20,12 @@
 
 ベータ版には、不具合が残っていることがあります。大切なファイルには安定版を使ってください。問題が見つからなければ、同じものが安定版になります。
 
-いまのベータ版は 0.1.6 です。
+いまのベータ版は 0.1.7 です。
 
 | お使いのパソコン | ダウンロード | 大きさ |
 |---|---|---|
-| Mac（M1 以降、macOS 15 以降） | [**lis-Office-0.1.6-mac-arm64.pkg**](https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.6/lis-Office-0.1.6-mac-arm64.pkg) | 約 209 MB |
-| Windows 11（64ビット） | [**lis-Office-0.1.6-windows-x64-setup.exe**](https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.6/lis-Office-0.1.6-windows-x64-setup.exe) | 約 153 MB |
+| Mac（M1 以降、macOS 15 以降） | [**lis-Office-0.1.7-mac-arm64.pkg**](https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.7/lis-Office-0.1.7-mac-arm64.pkg) | 約 209 MB |
+| Windows 11（64ビット） | [**lis-Office-0.1.7-windows-x64-setup.exe**](https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.7/lis-Office-0.1.7-windows-x64-setup.exe) | 約 153 MB |
 
 </details>
 
