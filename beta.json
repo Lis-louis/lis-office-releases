@@ -1,15 +1,15 @@
 {
-  "version": "0.1.6",
-  "notes": "・作りかけのスライドのデザインを、後から変えられるようにしました。右上の「デザイン」から選びます。書いた内容と、自分で変えた色や大きさは残ります\n・スライドを文書に変換するとき、文字の色・下線・リンク・番号付きの箇条書きが残るようにしました",
-  "pub_date": "2026-12-26T08:22:10Z",
+  "version": "0.1.7",
+  "notes": "・スライドを文書に変換するとき、表の結合したマス・列の幅・マスの塗り・文字の色や太字・リンクが残るようにしました\n・英語のまま残っていたお知らせと、ダイアログの言葉を日本語にしました",
+  "pub_date": "2026-12-26T11:28:38Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUjMrMnFUcG1VWDhnZXJ1Q0FnYzVCVWFtaG9mTDYwT3lURkN1SWtZbndlalV4Q0psV0k4ZE90WlpMUmV2VmxrMk5NcTdLbjFEM3RBSFN4RGx6UktmdkZ1alo3N2VEOWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjczMzMwCWZpbGU6bGlzLU9mZmljZS0wLjEuNi1tYWMtYXJtNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuMS42CkJPWXIybUVsNVF2NmdKYXFnR2Fqbzg0VlpzRUJmM3NjaHZkM01sNlVWWVdkay9mc2FobC9mYk5HYUJBRmZsQms3TEJqditUNHJ6UDZ5OVIzckZlakJnPT0K",
-      "url": "https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.6/lis-Office-0.1.6-mac-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUjMrMnFUcG1VWHpZYWp1NFc1blZqVzRUUGhHK0NvbDFwRFpLWUVOTW1BY2dUeHRyVVRuanQ0RlZuOUVJUjJBMTlqbzJrQXZhWlprc2JvMktPQjZGT3diNHBFTzdEWEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjg0NTE3CWZpbGU6bGlzLU9mZmljZS0wLjEuNy1tYWMtYXJtNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuMS43Cmd1QnJnYzUzUE5RR0tYbVRIanV6UUFiWVF3ZnZLU0RJc21QRFNQM2x5TFhLMGErR0NvYUlscVBneU9yQnVWOVF0eExuTHltYXgvUnkvQUhlZU9iQ0NRPT0K",
+      "url": "https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.7/lis-Office-0.1.7-mac-arm64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUjMrMnFUcG1VWHlEU1pyb3UrOGhJbTAyOXhzcktnM0dzWENJSFhQRE1xak1NRG9Dcy9ibXFGTXlobHVRcTI5TFkrYmx6QnVTTnZpNk5CckpwMzA0MjBjbzA5eTdKYmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjczMzMwCWZpbGU6bGlzLU9mZmljZS0wLjEuNi13aW5kb3dzLXg2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNgpKaDN3cXRvaHorQm13dzhLdmNWSEZVMlhheFM1dUlYSFFmWXJQQUQ3RWl3YkFLcXh5dktKM200YVVlN1VDc29GZWdBakVhOGk4N0oyM092TThGZExBQT09Cg==",
-      "url": "https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.6/lis-Office-0.1.6-windows-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUjMrMnFUcG1VWCthNEVvbU5FbmJBbVE5Z2pSRmdEWlBWalBYSTEzSDVZbk56bEJzanhBREtabFVXNE5YdzRsM2xjaGhTUTd5L0cxdDFaTEVEenIyelQxUXV0OHEwYVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjg0NTE4CWZpbGU6bGlzLU9mZmljZS0wLjEuNy13aW5kb3dzLXg2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNwpFeEk2a0FDaFBUT295OGJQc1Q4VnoySzZrdjNlUW0rNm9pTXNaZHRId2ZwYzNnMG9qN21lQXhDZC9rd0V6V1hKN2EzQ0RYMTd2R2xnME5JNzJpL2tEdz09Cg==",
+      "url": "https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.7/lis-Office-0.1.7-windows-x64-setup.exe"
     }
   }
 }
