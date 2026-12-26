@@ -1,0 +1,15 @@
+{
+  "version": "0.1.4",
+  "notes": "・暗い画面のとき、編集中のスライドの背景が黒く見え、スライドショーと色が違っていたのを直しました。編集中も、本当の色で見えます\n・表に打った日付と円を、Excel と同じように扱うようにしました。2026/12/25 は年まで見え、¥1,000 は金額になります。入りきらないときは、列が広がります\n・スライドのひな形を3つ増やしました",
+  "pub_date": "2026-12-25T16:59:12Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUjMrMnFUcG1VWHpXUXhhZnhiRzU2UWg1Y0VPQXEzME03YXhCY250aHNwblVpMHVGSithajdiWjJpQ1BPdUZwUHFaL1N1VzY3bmMzQkdWc3IvaWFFMEszbHh3bS9FVVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjE3OTUxCWZpbGU6bGlzLU9mZmljZS0wLjEuNC1tYWMtYXJtNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuMS40CnVxUEtZaCtqTUZKREVIcU1nSFlLY3RsN0FkZVYwL3ZyYjlPalVjRVhpVUx4ZlRyLzVHZExtbEE5WFY4Y21xeW1oTmpYS0VXUzV0b0Q0S21aTmoxTENBPT0K",
+      "url": "https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.4/lis-Office-0.1.4-mac-arm64.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUjMrMnFUcG1VWDB1Rkh5ZFB6K01QbUoreUN6NWwxZlJWclhwSEptS0pZQXg3eEgxeUVJRllqd0FZbG1MbFd0K2ZiZUk5bFlLd0hJZXlPdW5tdFUxZlMyN2w0QWZvdGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjE3OTUyCWZpbGU6bGlzLU9mZmljZS0wLjEuNC13aW5kb3dzLXg2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNAphR0JzT3ppMUxzMVF1UDlZQ2cyM2xIb2phcDJ6czJSYU9GZU1IRHdKV3hLeUFlOENmNjlldWFQM2g0MlcranZNMVZFcmQ0b3k5bkVRSlpra3R1em5CUT09Cg==",
+      "url": "https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.4/lis-Office-0.1.4-windows-x64-setup.exe"
+    }
+  }
+}
