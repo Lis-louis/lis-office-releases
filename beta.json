@@ -1,15 +1,15 @@
 {
-  "version": "0.1.4",
-  "notes": "・暗い画面のとき、編集中のスライドの背景が黒く見え、スライドショーと色が違っていたのを直しました。編集中も、本当の色で見えます\n・表に打った日付と円を、Excel と同じように扱うようにしました。2026/12/25 は年まで見え、¥1,000 は金額になります。入りきらないときは、列が広がります\n・スライドのひな形を3つ増やしました",
-  "pub_date": "2026-12-25T16:59:12Z",
+  "version": "0.1.5",
+  "notes": "・「設定」で、安定版とベータ版のどちらの更新を受け取るかを選べるようにしました。はじめは安定版です\n・文書を開いたまま「ライト」「ダーク」を切り替えると、編集画面もすぐ変わるようにしました\n・表の関数の説明で、英語のまま残っていたものを日本語にしました（GROUPBY、LAMBDA、T.TEST など）\n・「使っている部品」の画面に、エンジンの一部を変えていることを書きました",
+  "pub_date": "2026-12-26T04:28:49Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUjMrMnFUcG1VWHpXUXhhZnhiRzU2UWg1Y0VPQXEzME03YXhCY250aHNwblVpMHVGSithajdiWjJpQ1BPdUZwUHFaL1N1VzY3bmMzQkdWc3IvaWFFMEszbHh3bS9FVVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjE3OTUxCWZpbGU6bGlzLU9mZmljZS0wLjEuNC1tYWMtYXJtNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuMS40CnVxUEtZaCtqTUZKREVIcU1nSFlLY3RsN0FkZVYwL3ZyYjlPalVjRVhpVUx4ZlRyLzVHZExtbEE5WFY4Y21xeW1oTmpYS0VXUzV0b0Q0S21aTmoxTENBPT0K",
-      "url": "https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.4/lis-Office-0.1.4-mac-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUjMrMnFUcG1VWDBQdUFKZkZHNFppZGo1VnFYeXpsTmRXazhNVXZ0U1l1cFNlTW5qa3BYd3VjdVZidHNoTjl3OHArQXRvdDNVSFkwbUNJV3N3TGFSUFRPdStMQmlVdkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjU5MzI5CWZpbGU6bGlzLU9mZmljZS0wLjEuNS1tYWMtYXJtNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuMS41CndpanIzbWZqNWx3eHIwdFgxOURLWHVRWVBUOEVSQ3Fzd1ZaSy9nVHZ0REh6SFh5QlQ4d2NESXhlTm91UWNxdC9Sc2gydXBYbmszZDNOd09LVmMzQ0R3PT0K",
+      "url": "https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.5/lis-Office-0.1.5-mac-arm64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUjMrMnFUcG1VWDB1Rkh5ZFB6K01QbUoreUN6NWwxZlJWclhwSEptS0pZQXg3eEgxeUVJRllqd0FZbG1MbFd0K2ZiZUk5bFlLd0hJZXlPdW5tdFUxZlMyN2w0QWZvdGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjE3OTUyCWZpbGU6bGlzLU9mZmljZS0wLjEuNC13aW5kb3dzLXg2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNAphR0JzT3ppMUxzMVF1UDlZQ2cyM2xIb2phcDJ6czJSYU9GZU1IRHdKV3hLeUFlOENmNjlldWFQM2g0MlcranZNMVZFcmQ0b3k5bkVRSlpra3R1em5CUT09Cg==",
-      "url": "https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.4/lis-Office-0.1.4-windows-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUjMrMnFUcG1VWDl6Q2g2VERGcnBLOGFKVlZYSk5JL2haeGN0NDVOUFJBeXVnZTMxSkVNR1hmNVpiK3RJVHdvODY5WnZMdm92enQzQlpoRE8xOUlwVVVEaiswMUNLQ1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjU5MzI5CWZpbGU6bGlzLU9mZmljZS0wLjEuNS13aW5kb3dzLXg2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNQp2bHJBWEJZdmhVUzRsU1VJNHVNN3JKM1ZtTHNxQ3QxMjluRjVoUjE5b0dDOExIZnFVNWZEcytremZ3SFAwWkRFSVJ5NjZOcE95TnI0emE1TDZtR0lEZz09Cg==",
+      "url": "https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.5/lis-Office-0.1.5-windows-x64-setup.exe"
     }
   }
 }
