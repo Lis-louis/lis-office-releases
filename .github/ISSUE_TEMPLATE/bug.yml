@@ -1,0 +1,26 @@
+name: 不具合の報告
+description: うまく動かないこと
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: 個人の情報や大切な文書は付けないでください。安全にかかわる不具合は「Security」から知らせてください。
+  - type: input
+    id: version
+    attributes: { label: lis Office の版, placeholder: "0.1.4" }
+    validations: { required: true }
+  - type: dropdown
+    id: os
+    attributes: { label: 環境, options: [Mac, Windows, iPhone・iPad, Android] }
+    validations: { required: true }
+  - type: dropdown
+    id: kind
+    attributes: { label: どこで, options: [文書, 表, スライド, リンクと変換, インストールと更新, そのほか] }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: 起きたことと、そこまでの手順 }
+    validations: { required: true }
+  - type: textarea
+    id: expected
+    attributes: { label: どうなってほしかったか }
