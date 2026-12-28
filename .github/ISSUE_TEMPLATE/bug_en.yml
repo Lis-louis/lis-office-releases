@@ -1,0 +1,26 @@
+name: Report a problem (English)
+description: Something does not work
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Do not attach personal information or important documents. Report security problems from "Security".
+  - type: input
+    id: version
+    attributes: { label: lis Office version, placeholder: "0.1.4" }
+    validations: { required: true }
+  - type: dropdown
+    id: os
+    attributes: { label: System, options: [Mac, Windows, iPhone or iPad, Android] }
+    validations: { required: true }
+  - type: dropdown
+    id: kind
+    attributes: { label: Where, options: [Document, Spreadsheet, Slides, Links and conversion, Installing and updating, Other] }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: What happened, and the steps before it }
+    validations: { required: true }
+  - type: textarea
+    id: expected
+    attributes: { label: What you expected }
