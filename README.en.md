@@ -9,16 +9,16 @@ It is free to use. Make a copy of important files before you open them.
 **The app is in Japanese only for now.** An English version is being prepared.
 
 > [!WARNING]
-> **In versions up to 0.1.7, do not save files that contain pie charts.** All the colors in the pie chart turn black. This will be fixed in 0.1.8.
+> **In versions up to 0.1.7, do not save files that contain pie charts.** All the colors in the pie chart turn black. This is fixed in 0.1.8, so please install the new version. Files that already turned black need their colors set again.
 
 ## Download
 
-**Stable version 0.1.4** (recommended for most people)
+**Stable version 0.1.8** (recommended for most people)
 
 | Your computer | Download | Size |
 |---|---|---|
-| Mac (M1 or later, macOS 15 or later) | [**lis-Office-0.1.4-mac-arm64.pkg**](https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.4/lis-Office-0.1.4-mac-arm64.pkg) | About 209 MB |
-| Windows 11 (64-bit) | [**lis-Office-0.1.4-windows-x64-setup.exe**](https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.4/lis-Office-0.1.4-windows-x64-setup.exe) | About 153 MB |
+| Mac (M1 or later, macOS 15 or later) | [**lis-Office-0.1.8-mac-arm64.pkg**](https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.8/lis-Office-0.1.8-mac-arm64.pkg) | About 209 MB |
+| Windows 11 (64-bit) | [**lis-Office-0.1.8-windows-x64-setup.exe**](https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.8/lis-Office-0.1.8-windows-x64-setup.exe) | About 153 MB |
 
 [What's new](https://github.com/Lis-louis/lis-office-releases/releases/latest) · [Earlier versions](https://github.com/Lis-louis/lis-office-releases/releases)
 
@@ -27,12 +27,7 @@ It is free to use. Make a copy of important files before you open them.
 
 Beta versions may still have problems. Use the stable version for important files. If no problems are found, the same files become the stable version.
 
-The current beta version is 0.1.8.
-
-| Your computer | Download | Size |
-|---|---|---|
-| Mac (M1 or later, macOS 15 or later) | [**lis-Office-0.1.8-mac-arm64.pkg**](https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.8/lis-Office-0.1.8-mac-arm64.pkg) | About 209 MB |
-| Windows 11 (64-bit) | [**lis-Office-0.1.8-windows-x64-setup.exe**](https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.8/lis-Office-0.1.8-windows-x64-setup.exe) | About 153 MB |
+There is no beta version newer than the stable version.
 
 </details>
 
