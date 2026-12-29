@@ -6,7 +6,7 @@ An office suite for documents, spreadsheets and slides in one app. It opens and 
 
 It is free to use. Make a copy of important files before you open them.
 
-**The app is in Japanese only for now.** An English version is being prepared.
+**The app starts in Japanese.** From version 0.1.9 you can switch it to English: open 設定 (Settings) and choose English under 表示の言葉 / Language. Versions up to 0.1.8 are in Japanese only.
 
 > [!WARNING]
 > **In versions up to 0.1.7, do not save files that contain pie charts.** All the colors in the pie chart turn black. This is fixed in 0.1.8, so please install the new version. Files that already turned black need their colors set again.
@@ -27,7 +27,12 @@ It is free to use. Make a copy of important files before you open them.
 
 Beta versions may still have problems. Use the stable version for important files. If no problems are found, the same files become the stable version.
 
-There is no beta version newer than the stable version.
+The current beta version is 0.1.9.
+
+| Your computer | Download | Size |
+|---|---|---|
+| Mac (M1 or later, macOS 15 or later) | [**lis-Office-0.1.9-mac-arm64.pkg**](https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.9/lis-Office-0.1.9-mac-arm64.pkg) | About 210 MB |
+| Windows 11 (64-bit) | [**lis-Office-0.1.9-windows-x64-setup.exe**](https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.9/lis-Office-0.1.9-windows-x64-setup.exe) | About 154 MB |
 
 </details>
 
@@ -42,7 +47,7 @@ You need a Mac with Apple silicon (M1 or later), macOS 15 or later, and about 60
 
 Steps 2 and 3 are needed because the app does not have Apple's paid signature and notarization. To check that your download is correct, compare the result of `shasum -a 256 <file name>` with `SHA256SUMS.txt`.
 
-When a new version is available, a message appears at the top of the app. Click **更新する** (Update) to download it, replace the app and open it again. You may be asked for your Mac password. To check yourself, choose **更新を確認…** (Check for updates) in the **lis Office** menu. You can turn off automatic checks in **設定** (Settings).
+Updates: from version 0.1.9, new versions (about 200 MB) download in the background, and a message appears at the top of the app when one is ready. Click **Update** (更新する); your Mac asks for permission, then the app is replaced and opened again. To check yourself, open **Settings** (設定) and click **Check for updates** (更新を確認). In versions up to 0.1.8, use the menu bar at the very top of the screen: **lis Office → 更新を確認…**. You can turn off automatic updates in Settings.
 
 To remove the app, move lis Office from Applications to the Trash.
 
@@ -56,7 +61,7 @@ You need Windows 11 (64-bit) and about 1.2 GB of free space. Updates temporarily
 
 Step 2 is needed because the app does not have a paid signature. To check that your download is correct, compare the result of `Get-FileHash <file name>` in PowerShell with `SHA256SUMS.txt`.
 
-You can update from inside the app, as on Mac. To remove it, go to **Settings → Apps → Installed apps**.
+Updates: from version 0.1.9, new versions download in the background and are installed when you close lis Office. Click **Update** to install one right away. You can turn off automatic updates in Settings. To remove it, go to **Settings → Apps → Installed apps**.
 
 The Windows version was tested on a virtual Windows 11 PC running on an Arm Mac. **Printing, Japanese input and copying to and from other apps have not been tested yet.**
 
