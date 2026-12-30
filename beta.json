@@ -1,15 +1,15 @@
 {
-  "version": "0.1.9",
-  "notes": "",
-  "pub_date": "2026-12-29T05:41:41Z",
+  "version": "0.1.10",
+  "notes": "0.1.9（ベータ版）の内容も入っています。",
+  "pub_date": "2026-12-30T16:19:09Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUjMrMnFUcG1VWDJVWDY1blB5dlBRV1J2QUhZS242azdNZ1pQSEVzS0R5NFFzZVY1aTVjVWJvdWZlWWdjN3dSZlJNbDZIbGZZay9IalArRVcxOUdCenlxVUNPT3RBU0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTIyOTAxCWZpbGU6bGlzLU9mZmljZS0wLjEuOS1tYWMtYXJtNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuMS45ClcydzcybUw5NEdwK2RSMEk0VDBTVERVNk5OUlMwYmk4aFRZSEYzLzNZRXZZNXJyOXNjTVpzZG9vcWVkUGhCVHFQYWZIL1U3ZFZ1V1RrWUNMUWdHWUN3PT0K",
-      "url": "https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.9/lis-Office-0.1.9-mac-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUjMrMnFUcG1VWDA0bllmQ1ZnNlBYRjNBMEZoaHN5c2Y3TDQxRzZjaEJzWGZpMHRsamo0ck8vemk5am4xRVZzUmxkd1ZRd29FckdqZDNHa1o5ZU1NN0hpNWd6ekxUTXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ3NTQ4CWZpbGU6bGlzLU9mZmljZS0wLjEuMTAtbWFjLWFybTY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMTAKSjNIZUhiVzBqUW5DTVFVVitMRXk1Rm54VWVPTm9Mb1pBNE96LzFpNXVZeGx6ZDhZRDhML2FMMmxFbGZiY01GU0lpWEZZMjVIakVKcFhnZlBGLzV6QlE9PQo=",
+      "url": "https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.10/lis-Office-0.1.10-mac-arm64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUjMrMnFUcG1VWHh3ZCtDdmJjZGJReDVIS2Y1aWpsUlM1cXR1aHVPRXlWWTEwOU1ONFh5ZTdYVVMrS2JNNm8vRmoyNGUyZmVZZVJqTER6bFpOY1ZBRE1Bd2NuL1Nsa3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTIyOTAxCWZpbGU6bGlzLU9mZmljZS0wLjEuOS13aW5kb3dzLXg2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuOQpKS1dwTDMrSXBJaTRlUnBJZmw0M2gzcy8xNkJQL1pTUmgwbnZoRklSekl6T3JGUDczZXBJYVk4WlRTYUZGS0xRRXhIUC9RRkpBRHJCQmpWTFZHYjdEdz09Cg==",
-      "url": "https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.9/lis-Office-0.1.9-windows-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUjMrMnFUcG1VWHpTazVuOHZOTjQ5YWQxZTdPZ3ZLbzUwSDl3Y1lucFBaVVQzdUF0TUpjYWFXNmkzQTkyQlhNeGZVT2hRUUNnSzF3Q2Z4d3NDdUsrTk5YWnZMZ29jY2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ3NTQ4CWZpbGU6bGlzLU9mZmljZS0wLjEuMTAtd2luZG93cy14NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEwCm9QRzJQLzc0MjZEcHJQUGdwNUZlYkU5aHB2Nkl3d2xrQnpYWSt4TGxNdFQ5bXpLeXlacFRyc0Y5SEY3NUVCZ2RBUGlDRmVGc0s4N0JHbmNtcVQ4NkRBPT0K",
+      "url": "https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.10/lis-Office-0.1.10-windows-x64-setup.exe"
     }
   }
 }
