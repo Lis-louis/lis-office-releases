@@ -11,12 +11,12 @@
 
 ## ダウンロード
 
-**安定版 0.1.8**（ふつうは、こちら）
+**安定版 0.1.10**（ふつうは、こちら）
 
 | お使いのパソコン | ダウンロード | 大きさ |
 |---|---|---|
-| Mac（M1 以降、macOS 15 以降） | [**lis-Office-0.1.8-mac-arm64.pkg**](https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.8/lis-Office-0.1.8-mac-arm64.pkg) | 約 209 MB |
-| Windows 11（64ビット） | [**lis-Office-0.1.8-windows-x64-setup.exe**](https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.8/lis-Office-0.1.8-windows-x64-setup.exe) | 約 153 MB |
+| Mac（M1 以降、macOS 15 以降） | [**lis-Office-0.1.10-mac-arm64.pkg**](https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.10/lis-Office-0.1.10-mac-arm64.pkg) | 約 210 MB |
+| Windows 11（64ビット） | [**lis-Office-0.1.10-windows-x64-setup.exe**](https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.10/lis-Office-0.1.10-windows-x64-setup.exe) | 約 154 MB |
 
 [変わった点を見る](https://github.com/Lis-louis/lis-office-releases/releases/latest) ・ [前の版を見る](https://github.com/Lis-louis/lis-office-releases/releases)
 
@@ -25,12 +25,7 @@
 
 ベータ版には、不具合が残っていることがあります。大切なファイルには安定版を使ってください。問題が見つからなければ、同じものが安定版になります。
 
-いまのベータ版は 0.1.9 です。
-
-| お使いのパソコン | ダウンロード | 大きさ |
-|---|---|---|
-| Mac（M1 以降、macOS 15 以降） | [**lis-Office-0.1.9-mac-arm64.pkg**](https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.9/lis-Office-0.1.9-mac-arm64.pkg) | 約 210 MB |
-| Windows 11（64ビット） | [**lis-Office-0.1.9-windows-x64-setup.exe**](https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.9/lis-Office-0.1.9-windows-x64-setup.exe) | 約 154 MB |
+いまは、安定版より新しいベータ版はありません。
 
 </details>
 
