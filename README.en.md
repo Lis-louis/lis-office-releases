@@ -13,12 +13,12 @@ It is free to use. Make a copy of important files before you open them.
 
 ## Download
 
-**Stable version 0.1.8** (recommended for most people)
+**Stable version 0.1.10** (recommended for most people)
 
 | Your computer | Download | Size |
 |---|---|---|
-| Mac (M1 or later, macOS 15 or later) | [**lis-Office-0.1.8-mac-arm64.pkg**](https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.8/lis-Office-0.1.8-mac-arm64.pkg) | About 209 MB |
-| Windows 11 (64-bit) | [**lis-Office-0.1.8-windows-x64-setup.exe**](https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.8/lis-Office-0.1.8-windows-x64-setup.exe) | About 153 MB |
+| Mac (M1 or later, macOS 15 or later) | [**lis-Office-0.1.10-mac-arm64.pkg**](https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.10/lis-Office-0.1.10-mac-arm64.pkg) | About 210 MB |
+| Windows 11 (64-bit) | [**lis-Office-0.1.10-windows-x64-setup.exe**](https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.10/lis-Office-0.1.10-windows-x64-setup.exe) | About 154 MB |
 
 [What's new](https://github.com/Lis-louis/lis-office-releases/releases/latest) · [Earlier versions](https://github.com/Lis-louis/lis-office-releases/releases)
 
@@ -27,12 +27,7 @@ It is free to use. Make a copy of important files before you open them.
 
 Beta versions may still have problems. Use the stable version for important files. If no problems are found, the same files become the stable version.
 
-The current beta version is 0.1.9.
-
-| Your computer | Download | Size |
-|---|---|---|
-| Mac (M1 or later, macOS 15 or later) | [**lis-Office-0.1.9-mac-arm64.pkg**](https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.9/lis-Office-0.1.9-mac-arm64.pkg) | About 210 MB |
-| Windows 11 (64-bit) | [**lis-Office-0.1.9-windows-x64-setup.exe**](https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.9/lis-Office-0.1.9-windows-x64-setup.exe) | About 154 MB |
+There is no beta version newer than the stable version.
 
 </details>
 
