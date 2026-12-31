@@ -1,15 +1,15 @@
 {
-  "version": "0.1.10",
-  "notes": "0.1.9（ベータ版）の内容も入っています。",
-  "pub_date": "2026-12-30T16:19:09Z",
+  "version": "0.1.11",
+  "notes": "AI に頼んでも「このままでよさそうです」と出て、直してもらえないことがあったのを直しました。\n\n・軽いモデルは、直したと言いながら、中身を変えずに返すことがあります。そのときは、自動で1回だけ作り直してもらいます\n・AI が作った表で、分からない数のセルに「（要確認）」と入り、計算が全部 #VALUE! になることがあったのを直しました。数式が使うセルは空にするので、数を入れれば計算されます\n・Windows で、本物の lisorizon-WinX とつないで確かめました\n\n0.1.9 と 0.1.10 で入ったものは、リリースのページに続けて書いてあります。",
+  "pub_date": "2026-12-31T09:39:48Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUjMrMnFUcG1VWDA0bllmQ1ZnNlBYRjNBMEZoaHN5c2Y3TDQxRzZjaEJzWGZpMHRsamo0ck8vemk5am4xRVZzUmxkd1ZRd29FckdqZDNHa1o5ZU1NN0hpNWd6ekxUTXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ3NTQ4CWZpbGU6bGlzLU9mZmljZS0wLjEuMTAtbWFjLWFybTY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMTAKSjNIZUhiVzBqUW5DTVFVVitMRXk1Rm54VWVPTm9Mb1pBNE96LzFpNXVZeGx6ZDhZRDhML2FMMmxFbGZiY01GU0lpWEZZMjVIakVKcFhnZlBGLzV6QlE9PQo=",
-      "url": "https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.10/lis-Office-0.1.10-mac-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUjMrMnFUcG1VWHhvM09rM2g1REtSWmxPRHd2UjVyU2JXTWdLcXZ4eWY4NTRlcjkzMkovUUZ1K2d3YVhBT3JSZk5FaUtFRmloaXJMdytYVXJMQzQ4RjlkMnlMZ1JWM3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA5OTg4CWZpbGU6bGlzLU9mZmljZS0wLjEuMTEtbWFjLWFybTY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMTEKQkk5UGUvbm5EZzR5RldSL0NlQXI4cGNYeCtpM1VQS29Ya2hWZ1dQM3NqSk5LRTgrcW5henZyR2tQMnY2djdEMjc0QXBKSHVrVXgvalE4VW1JOWcyQ1E9PQo=",
+      "url": "https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.11/lis-Office-0.1.11-mac-arm64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUjMrMnFUcG1VWHpTazVuOHZOTjQ5YWQxZTdPZ3ZLbzUwSDl3Y1lucFBaVVQzdUF0TUpjYWFXNmkzQTkyQlhNeGZVT2hRUUNnSzF3Q2Z4d3NDdUsrTk5YWnZMZ29jY2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ3NTQ4CWZpbGU6bGlzLU9mZmljZS0wLjEuMTAtd2luZG93cy14NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEwCm9QRzJQLzc0MjZEcHJQUGdwNUZlYkU5aHB2Nkl3d2xrQnpYWSt4TGxNdFQ5bXpLeXlacFRyc0Y5SEY3NUVCZ2RBUGlDRmVGc0s4N0JHbmNtcVQ4NkRBPT0K",
-      "url": "https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.10/lis-Office-0.1.10-windows-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUjMrMnFUcG1VWCs2cTBzWE5Xa3dHaW5MWDBaTTJwOVYzN2IwY1JNeWw0UWptNGpJRXhKMW5yZDFiclE4c0FuQjF0NTNNVEZnY2gvVFJGNVQrQ0JVMDhMeWFPbUFpOGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA5OTg4CWZpbGU6bGlzLU9mZmljZS0wLjEuMTEtd2luZG93cy14NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjExCkFUUzc0aHNOZmpMRkdmd3kyY2pDR1hzNG96TDZqeFpOQml1S3ZnNVJMdDJNQkpVVTN4SVh0T0JaOEhYTHdNci85b0hlbGR0ZU1MaGYraWx2ZmhCeURBPT0K",
+      "url": "https://github.com/Lis-louis/lis-office-releases/releases/download/v0.1.11/lis-Office-0.1.11-windows-x64-setup.exe"
     }
   }
 }
